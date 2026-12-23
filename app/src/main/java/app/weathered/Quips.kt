@@ -1,6 +1,6 @@
 package app.weathered
 
-/** Generated from the app's commentary table (rude, clean). */
+/** Generated from the app's commentary tables. Q: trades lines (rude, clean). G: any-job lines with {placeholders}. JX: job-only jabs. */
 object Quips {
     val Q: Map<String, List<Pair<String, String>>> = mapOf(
         "thunder" to listOf(
@@ -10,7 +10,7 @@ object Quips {
             "Thunder means you're in range, genius. The ladder's aluminum and so is everything between your ears." to "Thunderstorms. Get off the roof and out of the open.",
             "That's a fucking thunderstorm. Your boss won't make you finish the ticket. He'll just make you feel like shit about it." to "Thunderstorms. Get off the roof and out of the open.",
             "Sit in the truck, eat your sad gas station sandwich and wait it out like the overpaid lawn ornament you are." to "Thunderstorms. Get off the roof and out of the open.",
-            "If you die up there, the company sends flowers and posts your job on Indeed the same afternoon. Get down, dickhead." to "Thunderstorms. Get off the roof and out of the open.",
+            "If you die up there, the company sends flowers and posts your job on Indeed the same afternoon. Get down, dipshit." to "Thunderstorms. Get off the roof and out of the open.",
             "Storm's rolling in. Perfect time to pretend you're 'waiting on parts' like you do every other fucking day." to "Thunderstorms. Get off the roof and out of the open.",
             "Lightning kills more people than sharks, and you can't even swim. You're fucked both ways. Get inside." to "Thunderstorms. Get off the roof and out of the open.",
             "Thunderstorm. Your clean safety record is the only thing you've got going for you. Don't fuck that up too." to "Thunderstorms. Get off the roof and out of the open.",
@@ -18,7 +18,7 @@ object Quips {
             "Storm's here. Go sit in the van and stare at your pay stub. Same feeling as getting struck, honestly." to "Thunderstorms. Get off the roof and out of the open.",
             "Thunder outside and the customer still wants you 'between 8 and 5'. Tell them God rescheduled their dumb ass." to "Thunderstorms. Get off the roof and out of the open.",
             "That's lightning, not the shop light flickering. Inside. Now. You absolute dented hard hat." to "Thunderstorms. Get off the roof and out of the open.",
-            "Lightning doesn't care how many years you've been doing this. Neither does anyone else, cunt. Get inside." to "Thunderstorms. Get off the roof and out of the open.",
+            "Lightning doesn't care how many years you've been doing this. Neither does anyone else, dumbass. Get inside." to "Thunderstorms. Get off the roof and out of the open.",
             "Storming like a bitch. The only thing that should be getting hammered right now is you, after work." to "Thunderstorms. Get off the roof and out of the open.",
             "Storm warning. The only thing you've ever been warned about more is your attitude." to "Thunderstorms. Get off the roof and out of the open.",
             "It's storming and you're still on the ladder. Natural selection is watching you, fuckface." to "Thunderstorms. Get off the roof and out of the open.",
@@ -28,7 +28,7 @@ object Quips {
             "Hotter than Satan's ballsack. Drink some goddamn water before you pass out in an attic and they find you by the smell." to "Dangerously hot. Water, shade and breaks.",
             "It's 140 in that attic and you're still dumb enough to go up there. Water. Shade. Prayer." to "Dangerously hot. Water, shade and breaks.",
             "You're sweating through a shirt you've owned since 2014. Hydrate, you salty raccoon." to "Dangerously hot. Water, shade and breaks.",
-            "Monster Energy is not water and your liver has been screaming about it for years, dickhead." to "Dangerously hot. Water, shade and breaks.",
+            "Monster Energy is not water and your liver has been screaming about it for years, numbnuts." to "Dangerously hot. Water, shade and breaks.",
             "Rooftop unit in this heat? Hope your will's up to date. It'd be the only paperwork you ever finished." to "Dangerously hot. Water, shade and breaks.",
             "Heat index says death. Your boss says 'one more call'. Only one of them is lying, and it's not the fucking thermometer." to "Dangerously hot. Water, shade and breaks.",
             "You smell like a dumpster behind a Taco Bell and it's 9 AM. Drink something clear, you swamp-assed bastard." to "Dangerously hot. Water, shade and breaks.",
@@ -42,7 +42,7 @@ object Quips {
             "Hot as hell. You look like a rotisserie chicken that's given up on life." to "Dangerously hot. Water, shade and breaks.",
             "It's so hot even your excuses are sweating. Drink water, you crusty fuck." to "Dangerously hot. Water, shade and breaks.",
             "Your hard hat is now an oven and your brain is the casserole. Shade, now." to "Dangerously hot. Water, shade and breaks.",
-            "Attic, crawlspace or roof today? Doesn't matter, all three want you dead. Hydrate, cunt." to "Dangerously hot. Water, shade and breaks."
+            "Attic, crawlspace or roof today? Doesn't matter, all three want you dead. Hydrate, dipshit." to "Dangerously hot. Water, shade and breaks."
         ),
         "warm" to listOf(
             "Warm one. Your ass crack will be a Slip 'N Slide by lunch. Plan accordingly, princess." to "Warm out. Drink water and wear sunscreen.",
@@ -51,13 +51,13 @@ object Quips {
             "Nice and warm, and you'll still find something to bitch about. It's your one real skill." to "Warm out. Drink water and wear sunscreen.",
             "T-shirt weather. Not 'take your shirt off at the customer's house' weather, you hairy animal." to "Warm out. Drink water and wear sunscreen.",
             "Warm day. Drink water before you get pissy and dizzy and blame the apprentice again." to "Warm out. Drink water and wear sunscreen.",
-            "Good weather to work. Bad news, cunt: you still have to work." to "Warm out. Drink water and wear sunscreen.",
+            "Good weather to work. Bad news, asshole: you still have to work." to "Warm out. Drink water and wear sunscreen.",
             "Warm enough to sweat, not warm enough to call it off. Just like your whole life: mediocre as fuck." to "Warm out. Drink water and wear sunscreen.",
             "Warm and sunny. Enjoy it from inside the van while you 'do paperwork' for 45 minutes, you slacker." to "Warm out. Drink water and wear sunscreen.",
             "Warm out. The customer will still make you wear those little booties to walk on their shit carpet." to "Warm out. Drink water and wear sunscreen.",
             "Warm out. Your deodorant gave up at 7:15 and so did your customers." to "Warm out. Drink water and wear sunscreen.",
             "Sunny and warm. You'll come home redder than your overdue credit card statement." to "Warm out. Drink water and wear sunscreen.",
-            "Warm enough that your truck seat will brand your ass. Enjoy, dickhead." to "Warm out. Drink water and wear sunscreen.",
+            "Warm enough that your truck seat will brand your ass. Enjoy, dumbass." to "Warm out. Drink water and wear sunscreen.",
             "Pleasant day. Don't worry, you'll find a way to make it shit." to "Warm out. Drink water and wear sunscreen."
         ),
         "cold" to listOf(
@@ -80,8 +80,8 @@ object Quips {
         ),
         "cool" to listOf(
             "Hoodie weather. Yes, the one with the stain. Nobody's looking at you anyway." to "Chilly. Bring a jacket.",
-            "Chilly as shit at 6 AM, hot by noon, and you'll whine both times. Layers, dickhead." to "Chilly. Bring a jacket.",
-            "Bit nippy, princess. Bring a jacket you can peel off like your will to live." to "Chilly. Bring a jacket.",
+            "Chilly as shit at 6 AM, hot by noon, and you'll whine both times. Layers, jackass." to "Chilly. Bring a jacket.",
+            "Bit chilly, princess. Bring a jacket you can peel off like your will to live." to "Chilly. Bring a jacket.",
             "Sweater weather for normal people. Hi-vis hoodie weather for your sorry ass." to "Chilly. Bring a jacket.",
             "Cool and crisp. Perfect day to not fuck anything up. Try it for once in your life." to "Chilly. Bring a jacket.",
             "Jacket weather. Zip it up, unlike that panel you left open on Tuesday, you menace." to "Chilly. Bring a jacket.",
@@ -105,7 +105,7 @@ object Quips {
             "Clear your whole windshield this time, not a little porthole like a fucking submarine captain." to "Snow. Leave early and watch your footing.",
             "Slip on that driveway and the customer's homeowners insurance becomes your retirement plan." to "Snow. Leave early and watch your footing.",
             "Snowing like a bitch. Leave early, drive slow and accept that dispatch hates you personally." to "Snow. Leave early and watch your footing.",
-            "White shit falling from the sky. Walk like your knees are 90, because they basically are, cunt." to "Snow. Leave early and watch your footing.",
+            "White shit falling from the sky. Walk like your knees are 90, because they basically are, jackass." to "Snow. Leave early and watch your footing.",
             "Snow's falling. Your back's about to file a formal complaint after that driveway." to "Snow. Leave early and watch your footing.",
             "Snowing. Somewhere a guy works from home in his pajamas. That guy isn't you, chump." to "Snow. Leave early and watch your footing.",
             "It's snowing and the plows haven't hit your route. Neither has success." to "Snow. Leave early and watch your footing.",
@@ -113,8 +113,8 @@ object Quips {
         ),
         "rain" to listOf(
             "Rain. Because of course it fucking is." to "Rain. Cover your materials and wear rain gear.",
-            "It's pissing rain. Your 'waterproof' boots are about to confess they've been lying to you for months." to "Rain. Cover your materials and wear rain gear.",
-            "Wet as a fish's ass. Rain gear, dickhead. The set in the truck you've never once used." to "Rain. Cover your materials and wear rain gear.",
+            "It's pouring like hell. Your 'waterproof' boots are about to confess they've been lying to you for months." to "Rain. Cover your materials and wear rain gear.",
+            "Wet as a fish's ass. Rain gear, dipshit. The set in the truck you've never once used." to "Rain. Cover your materials and wear rain gear.",
             "Rain all day. The van's about to smell like wet dog and broken dreams. So, normal." to "Rain. Cover your materials and wear rain gear.",
             "Raining. Mud on the customer's carpet means a one-star review with your name in it, dumbass." to "Rain. Cover your materials and wear rain gear.",
             "Wet ladder, wet roof, wet you. Three ways to end up on next month's safety poster." to "Rain. Cover your materials and wear rain gear.",
@@ -135,7 +135,7 @@ object Quips {
             "Windy as fuck. That ladder's a kite with a death wish, and so are you." to "Gusty. Secure materials and watch ladders and lifts.",
             "Gusts strong enough to slap the stupid out of you. One can hope, dumbass." to "Gusty. Secure materials and watch ladders and lifts.",
             "Wind's ripping. Your tarp is a parachute now. Tie it down, genius." to "Gusty. Secure materials and watch ladders and lifts.",
-            "Blowing a gale. The hard hat strap exists because of people exactly like you." to "Gusty. Secure materials and watch ladders and lifts.",
+            "Blowing like hell. The hard hat strap exists because of people exactly like you." to "Gusty. Secure materials and watch ladders and lifts.",
             "Every sheet of plywood is a guillotine today. Carry it like you value your face, if you do." to "Gusty. Secure materials and watch ladders and lifts.",
             "Windy as a politician's mouth. Hold onto your shit." to "Gusty. Secure materials and watch ladders and lifts.",
             "Wind's howling. Your lift operator better not be a cowboy. Spoiler: he's a fucking cowboy." to "Gusty. Secure materials and watch ladders and lifts.",
@@ -144,7 +144,7 @@ object Quips {
             "Too windy for the lift, too windy for the ladder, never too windy for your boss to call asking where the fuck you are." to "Gusty. Secure materials and watch ladders and lifts.",
             "Wind's whipping. Your hat's gone, your plans are gone, and your dignity left years ago." to "Gusty. Secure materials and watch ladders and lifts.",
             "Gusty as fuck. Hold the ladder like it owes you money." to "Gusty. Secure materials and watch ladders and lifts.",
-            "Wind's so strong your excuses are flying away with it. Get to work, cunt." to "Gusty. Secure materials and watch ladders and lifts.",
+            "Wind's so strong your excuses are flying away with it. Get to work, dumbass." to "Gusty. Secure materials and watch ladders and lifts.",
             "Breezy. Not the nice kind, the kind that throws a ladder through somebody's windshield." to "Gusty. Secure materials and watch ladders and lifts.",
             "Gale force. Even your bad decisions are getting blown sideways today." to "Gusty. Secure materials and watch ladders and lifts."
         ),
@@ -184,6 +184,202 @@ object Quips {
             "Perfect day. The universe is giving you every chance, and you're about to waste it." to "A genuinely nice day. Make it count.",
             "Beautiful weather. Too bad your truck smells like feet and regret." to "A genuinely nice day. Make it count.",
             "Clear and calm. The only thing in the way today is your own lazy ass." to "A genuinely nice day. Make it count."
+        )
+    )
+    val G: Map<String, List<String>> = mapOf(
+        "thunder" to listOf(
+            "Lightning's out. Get inside before {boss} has to find a replacement {job} by lunch.",
+            "Thunderstorm. You're not special enough to get struck, but you're dumb enough to try.",
+            "Storm's here. Nobody at {spot} will cry if you get fried, so do it for yourself, jackass.",
+            "Lightning. Even {client} would rather you didn't die. Barely.",
+            "Thunder means get inside, not 'film it for your story,' you absolute walnut.",
+            "Storm rolling in. Perfect excuse to hide from {boss}, and for once it's legit.",
+            "If lightning hits you, {crew} will split your snacks before the ambulance shows up.",
+            "Thunderstorm. Stay inside. Your life insurance payout is not a retirement plan, dumbass.",
+            "Lightning's looking for the dumbest thing standing outside. Don't volunteer, champ.",
+            "Storm's here. Sit in {ride} and stare at the rain like it owes you money."
+        ),
+        "hot" to listOf(
+            "It's hot as balls. Drink water before you pass out at {spot} and {crew} films it.",
+            "Hotter than hell. Your deodorant quit before you did, you sweaty {job}.",
+            "Heat like this cooks brains, and yours was already medium-rare.",
+            "Hot enough that {ride} is basically an oven with a radio. Crack a window, genius.",
+            "Drink water. Energy drinks aren't water, and your heart is tired of your shit.",
+            "It's so hot even {boss} looks miserable. Small wins.",
+            "Sweating like a sinner in church. Hydrate, you swamp-ass {job}.",
+            "If you pass out today, {client} will step over you and ask for a manager.",
+            "Heat index says 'stay inside.' Your bank account says 'lol, no.'",
+            "Hot out. You'll smell like a gym bag by noon, so warn {crew} now."
+        ),
+        "warm" to listOf(
+            "Warm one. You'll be sweaty and annoyed by noon. So, normal.",
+            "Sunscreen, dipshit. Your face is already halfway to leather.",
+            "Nice and warm. You'll still find a way to bitch about it at {spot}.",
+            "Warm out. {ride} is going to smell like hot fries and bad decisions.",
+            "Pleasant weather, unpleasant you. Some things never change.",
+            "Warm day. Great for literally anything other than being a {job}.",
+            "Good weather. Too bad you're spending it with {client}.",
+            "Warm out. Drink water before you get cranky and blame {crew}.",
+            "T-shirt weather. Wear the clean one, if you even own one.",
+            "It's warm and sunny, and you're still going to be the cloud over {spot}."
+        ),
+        "cool" to listOf(
+            "Jacket weather. Not the stained one. Okay fine, the stained one.",
+            "Chilly morning, sweaty afternoon, whining all day. Layers, dumbass.",
+            "Cool out. Grab a hoodie and your last shred of motivation.",
+            "Crisp air, fresh start. Shame it's still you.",
+            "A little cold. {crew} will hear about it all day anyway, you big baby.",
+            "Jacket on. You're cranky enough without being cold too.",
+            "Cool and dry. Perfect day to not screw anything up. Try it for once.",
+            "Bring a layer, or don't and be the dumbass shivering at {spot} again.",
+            "Chilly. {ride} will take forever to warm up, just like you.",
+            "Cool weather. Your excuses are warmer than your hands."
+        ),
+        "cold" to listOf(
+            "Cold as {boss}'s heart. Layer up.",
+            "Freezing. Your hands are the only tools you can't replace, genius.",
+            "Cold as hell. Warm up {ride} and pray it starts.",
+            "Cold enough to freeze the snot in your nose. Sexy.",
+            "Bundle up, you shivering {job}. Nobody's coming to save you.",
+            "It's brutal out. {client} won't care, so dress like you do.",
+            "Freezing. Hat, gloves, and the will to live. Two outta three ain't bad.",
+            "Cold enough that your coffee dies before you do. Drink faster.",
+            "Bitter cold. Every breath outside is a reminder you chose this life, dumbass.",
+            "So cold even your bad attitude froze. Finally."
+        ),
+        "snow" to listOf(
+            "It's fucking snowing. Every idiot forgot how to drive, and you're the biggest one.",
+            "Snow. Leave early, drive slow, and don't wreck {ride}, you menace.",
+            "Snowing. {boss} still expects you on time. Shocking, I know.",
+            "Snow day? Not for you, you poor bastard. Go to {spot}.",
+            "White shit falling from the sky. Walk like your knees are 90, because they are.",
+            "Snow. Clean off your whole car, not just a peephole, you psycho.",
+            "It's snowing and you still don't own real boots. Incredible.",
+            "Slippery as hell. If you bust your ass, {crew} gets a video for the group chat.",
+            "Snow. Brake early. Your insurance can't take another one of your 'little bumps.'",
+            "Snowing. Shovel, salt, patience. You've got none of the three, jackass."
+        ),
+        "rain" to listOf(
+            "Rain. Because of course it fucking is.",
+            "Pouring. Grab a jacket, you soggy {job}.",
+            "Raining. Your 'waterproof' shoes are about to betray you, again.",
+            "Wet as hell. {ride} will smell like a wet dog all week.",
+            "Rain all day. Drive like you have a brain, for once.",
+            "It's raining on you specifically. The universe has seen your work.",
+            "Rain. Your hair, your shoes, your mood. All ruined by 9 AM.",
+            "Drizzle all day. Pointless and annoying as hell, just like {boss}'s meetings.",
+            "Raining. Don't track mud into {spot} unless you want everyone to hate you more.",
+            "Rain. Somewhere a guy with a better job is staying dry. Think about that, champ."
+        ),
+        "wind" to listOf(
+            "Windy as hell. Hold onto your hat, your coffee and your dignity.",
+            "Gusts strong enough to slap some sense into you. One can hope.",
+            "Wind's ripping. Anything not tied down is gone, like your motivation.",
+            "Windy. Park {ride} away from the trees unless you like surprise sunroofs.",
+            "Gale force. Even your bad decisions are getting blown sideways today.",
+            "Wind's howling. You'll show up at {spot} looking like you lost a fight.",
+            "So windy your excuses blew away. Go to work, jackass.",
+            "Gusty. Car doors are weapons today. Hold on to yours, dipshit.",
+            "Wind's nasty. Tie your shit down and lean into it like you lean into bad choices.",
+            "Breezy enough to blow you toward a better job. Almost, you poor bastard."
+        ),
+        "fog" to listOf(
+            "Fog thick as your skull. Headlights on, dumbass.",
+            "Pea soup out there. Drive like everyone's as dumb as you.",
+            "Foggy. You can't see shit, so slow the hell down.",
+            "Fog. Visibility's about as low as your standards.",
+            "Can't see the road, can't see your future. Same shit, different day.",
+            "So foggy the birds are walking. Slow your ass down.",
+            "Low visibility. Perfect, nobody has to look at your face on the way to {spot}.",
+            "Fog this thick hides everything except how lost you are in life.",
+            "Foggy as hell. Lights on in {ride}, not just your phone screen.",
+            "Fog. You'll find {spot} eventually. Purpose, probably never."
+        ),
+        "nice" to listOf(
+            "Perfect weather. If today sucks, that's all on you, champ.",
+            "Gorgeous out. No rain, no wind, no excuses, lazy ass.",
+            "Beautiful day. Even the weather is better at its job than you are.",
+            "Nice day. Try not to screw it up like everything else.",
+            "Weather's perfect. Your attitude is still trash, though.",
+            "Sunny and calm. {boss} is going to pile on extra work, just watch.",
+            "Great day to be literally anything but a {job}. But here you are.",
+            "Perfect weather. Shame you'll spend it dealing with {client}.",
+            "Nice out. Enjoy it, because tomorrow's probably gonna screw you.",
+            "Clear skies. Clearer than your career path, anyway.",
+            "No weather excuses today. You'll have to make one up, like always.",
+            "Lovely day. {crew} is going to be happy, and you'll find a way to ruin that."
+        )
+    )
+    val JX: Map<String, List<String>> = mapOf(
+        "trades" to listOf(
+            "Your truck has more fast food wrappers than tools. Clean that shit.",
+            "You've been 'almost done' at this job for three days, champ.",
+            "The customer googled the problem and thinks they know more than you. They might be right.",
+            "Measure twice, cut once. You've never done either right.",
+            "Your tape measure has seen more failure than a divorce lawyer."
+        ),
+        "landscape" to listOf(
+            "You make lawns look great and yourself look like hell.",
+            "Your leaf blower is louder than your personality, and that's saying something.",
+            "Rich people's grass gets treated better than you. Think about it.",
+            "You smell like gas and cut grass, and somehow that's your best look.",
+            "Edging like you're getting paid by the hour. Oh wait, you are."
+        ),
+        "delivery" to listOf(
+            "Leave the package at the door, not on the roof, you animal.",
+            "Your route has more stops than your love life has starts.",
+            "The dog on Maple Street hates you, and honestly, he's got a point.",
+            "'Sorry we missed you.' No you didn't, you didn't even knock.",
+            "Dispatch called. They want to know why you've been at the gas station 40 minutes."
+        ),
+        "warehouse" to listOf(
+            "Your back hurts and it's only Tuesday. Lift with your legs, genius.",
+            "The forklift has more personality than you.",
+            "Scan, lift, repeat, die inside. Living the dream.",
+            "You've walked 12 miles today and still haven't gotten anywhere in life.",
+            "The time clock is the only thing that respects you, and only because it has to."
+        ),
+        "office" to listOf(
+            "That meeting could have been an email, and you could've been someone better.",
+            "You've moved your mouse every four minutes so you look active. Pathetic.",
+            "Your chair is doing more work than you today.",
+            "Reply-all one more time and see what happens, jackass.",
+            "You're dressed business casual and doing nothing business or casual."
+        ),
+        "retail" to listOf(
+            "The customer is always right. That's the joke, and you're the punchline.",
+            "Smile, it's in the handbook. Dead inside isn't.",
+            "Someone's going to ask if you have it in the back. You don't. Nobody does.",
+            "You've said 'have a good one' 200 times and meant it zero.",
+            "Your name tag is the only thing about you people remember."
+        ),
+        "health" to listOf(
+            "You've seen worse than this weather. Mostly bodily fluids.",
+            "Your scrubs have stains you refuse to explain. Fair.",
+            "Twelve-hour shift, three-hour sleep, zero patience. Classic.",
+            "Patients think you're a saint. Your coworkers know better.",
+            "You can find a vein in the dark but can't find a parking spot. Incredible."
+        ),
+        "responder" to listOf(
+            "You run toward danger and still can't run a dishwasher right.",
+            "The station coffee is a war crime, and you drink it anyway.",
+            "Hero on the call, absolute disaster in the kitchen.",
+            "You've seen it all and still haven't seen a decent paycheck.",
+            "Lights and sirens, and you're still late to everything personal."
+        ),
+        "school" to listOf(
+            "Your GPA is lower than today's dew point.",
+            "Go to class. Your future self is already disappointed enough.",
+            "That 'group project' is you doing everything. Again. Sucker.",
+            "Your backpack weighs more than your ambition.",
+            "Skip class today and you'll have to explain to your mom why you're dumb."
+        ),
+        "other" to listOf(
+            "Whatever you do for work, you're probably doing it wrong.",
+            "Your job title is fancier than your actual work.",
+            "Nobody knows what you do all day, and honestly neither do you.",
+            "You're one bad day from quitting and one paycheck from staying. Classic.",
+            "Clock in, zone out, clock out. A career, really."
         )
     )
 }

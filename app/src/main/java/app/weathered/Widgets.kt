@@ -77,7 +77,7 @@ object Wx {
         val url = "https://api.open-meteo.com/v1/forecast?latitude=$lat&longitude=$lon" +
             "&current=temperature_2m,apparent_temperature,is_day,weather_code,wind_gusts_10m" +
             "&hourly=temperature_2m,apparent_temperature,precipitation_probability,precipitation,weather_code,wind_gusts_10m,is_day" +
-            "&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max" +
+            "&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max,precipitation_sum,snowfall_sum" +
             "&forecast_days=7&temperature_unit=fahrenheit&wind_speed_unit=mph&precipitation_unit=inch&timezone=auto"
         try {
             val con = URL(url).openConnection() as HttpURLConnection
@@ -151,6 +151,30 @@ object Wx {
     private fun hash(s: String): Long { var h = 2166136261L; for (ch in s) { h = h xor ch.code.toLong(); h = (h * 16777619L) and 0xffffffffL }; return h }
 
     /** Same idea as the app: judge the 8 AM to 8 PM work day, not just this hour. */
+    private lateinit var ctx: Context
+
+    /** The day's icon: the worst hour (Open-Meteo's pick) or, by default, what the day will mostly be like. */
+    private fun dayCode(j: JSONObject, k: Int): Int {
+        val D = j.getJSONObject("daily"); val worst = D.getJSONArray("weather_code").optInt(k)
+        if (prefs(ctx).getString("dayIcon", "typical") == "worst" || !D.has("precipitation_sum")) return worst
+        val H = j.getJSONObject("hourly"); val time = H.getJSONArray("time"); val code = H.getJSONArray("weather_code")
+        val day = D.getJSONArray("time").getString(k); val wet = ArrayList<Int>(); val dry = ArrayList<Int>()
+        for (i in 0 until time.length()) {
+            val t = time.getString(i); if (!t.startsWith(day)) continue
+            val h = t.substring(11, 13).toInt(); if (h < 7 || h > 21) continue
+            val c = code.optInt(i); if (c >= 51) wet += c else dry += c
+        }
+        if (wet.isEmpty() && dry.isEmpty()) return worst
+        fun most(a: List<Int>) = a.groupingBy { it }.eachCount().entries.maxWithOrNull(compareBy({ it.value }, { it.key }))!!.key
+        val amt = D.optJSONArray("precipitation_sum")?.optDouble(k, 0.0) ?: 0.0
+        val sn = D.optJSONArray("snowfall_sum")?.optDouble(k, 0.0) ?: 0.0
+        val pp = D.optJSONArray("precipitation_probability_max")?.optInt(k, 0) ?: 0
+        val storms = wet.filter { it >= 95 }
+        if (storms.size >= 2 && pp >= 40) return most(storms)
+        if (wet.size >= 3 && pp >= 40 && (amt >= 0.04 || sn >= 0.2)) return most(wet)
+        return if (dry.isNotEmpty()) most(dry) else minOf(3, worst)
+    }
+
     private fun quip(j: JSONObject, rude: Boolean): String {
         val H = j.getJSONObject("hourly"); val cur = j.getJSONObject("current")
         val time = H.getJSONArray("time"); val day = Instant.now().atOffset(ZoneOffset.ofTotalSeconds(j.optInt("utc_offset_seconds", 0))).toLocalDate().toString()
@@ -175,7 +199,17 @@ object Wx {
             thunder -> "thunder"; fMax >= 100 -> "hot"; snow -> "snow"; rain -> "rain"; gMax >= 30 -> "wind"; fog -> "fog"
             fMin <= 20 -> "cold"; fMax >= 85 -> "warm"; fMax <= 40 -> "cool"; else -> "nice"
         }
-        val list = Quips.Q[key] ?: Quips.Q.getValue("nice")
+        // Lines for the job picked in the app's setup, with its own words filled in.
+        val p0 = prefs(ctx)
+        val job = runCatching { JSONObject(p0.getString("job", null) ?: "{}") }.getOrDefault(JSONObject())
+        val jkey = job.optString("key", "trades")
+        fun fill(s: String) = Regex("\\{(\\w+)\\}").replace(s) { m -> job.optString(m.groupValues[1], "").ifEmpty { m.value } }
+        val clean = (Quips.Q[key] ?: Quips.Q.getValue("nice")).first().second
+        val list = ArrayList<Pair<String, String>>()
+        if (jkey == "trades") list += Quips.Q[key] ?: Quips.Q.getValue("nice")
+        Quips.G[key]?.forEach { list += fill(it) to clean }
+        if (key in setOf("nice", "cool", "warm", "cold")) (Quips.JX[jkey] ?: Quips.JX.getValue("other")).forEach { list += fill(it) to clean }
+        if (list.isEmpty()) list += Quips.Q.getValue("nice")
         // changes every 3 hours so the widget doesn't say the same thing all day
         val slot = Instant.now().atOffset(ZoneOffset.ofTotalSeconds(j.optInt("utc_offset_seconds", 0))).format(DateTimeFormatter.ofPattern("yyyy-MM-dd'T'HH")).let { it.substring(0, 11) + (it.substring(11, 13).toInt() / 3) }
         val p = list[(hash(j.optDouble("latitude").toString().take(5) + slot + key) % list.size).toInt()]
@@ -185,6 +219,7 @@ object Wx {
     private fun hr12(iso: String): String { val h = iso.substring(11, 13).toInt(); return "${if (h % 12 == 0) 12 else h % 12} ${if (h >= 12) "PM" else "AM"}" }
 
     private fun build(c: Context, layout: Int): RemoteViews {
+        ctx = c
         val rv = RemoteViews(c.packageName, layout)
         val open = PendingIntent.getActivity(c, 0, Intent(c, MainActivity::class.java).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK),
             PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_UPDATE_CURRENT)
@@ -255,7 +290,7 @@ object Wx {
             if (k >= dt.length()) { rv.setTextViewText(dN[kk], " "); continue }
             val date = LocalDate.parse(dt.getString(k))
             rv.setTextViewText(dN[kk], if (kk == 0) "Today" else date.dayOfWeek.name.take(3).lowercase().replaceFirstChar { it.uppercase() })
-            rv.setImageViewResource(dI[kk], icon(dc.optInt(k), true))
+            rv.setImageViewResource(dI[kk], icon(dayCode(j, k), true))
             val pc = dp.optInt(k); rv.setTextViewText(dP[kk], if (pc >= 10) "$pc%" else " ")
             rv.setTextViewText(dL[kk], t(lo.optDouble(k)))
             rv.setTextViewText(dH[kk], t(hi.optDouble(k)))

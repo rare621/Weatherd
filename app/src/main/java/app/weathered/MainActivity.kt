@@ -125,6 +125,15 @@ class MainActivity : Activity() {
             Thread { try { Wx.save(app, lat, lon, name, units, rude, gps, json) } catch (_: Exception) {} }.start()
         }
 
+        /** The job picked in setup (and the daily icon style), so the widgets roast the same person. */
+        @JavascriptInterface fun saveJob(json: String) {
+            runCatching {
+                val dayIcon = org.json.JSONObject(json).optString("dayIcon", "typical")
+                Wx.prefs(applicationContext).edit().putString("job", json).putString("dayIcon", dayIcon).apply()
+                Wx.renderAll(applicationContext)
+            }
+        }
+
         @JavascriptInterface fun open(url: String) = main.post { openExternal(Uri.parse(url)) }
 
         @JavascriptInterface fun exit() = main.post { finish() }
